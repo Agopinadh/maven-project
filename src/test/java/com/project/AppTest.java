@@ -1,3 +1,4 @@
+cat > src/test/java/com/project/AppTest.java <<'EOF'
 package com.project;
 
 import org.testng.Assert;
@@ -16,9 +17,11 @@ public class AppTest {
         App myApp = new App();
         Assert.assertEquals(1, myApp.userLogin("abc", "abc@123"));
     }
+
     @Test
     public void testLogin3() {
         App myApp = new App();
         Assert.assertEquals(1, myApp.userLogin("abc", "abc@123"));
     }
 }
+EOF
